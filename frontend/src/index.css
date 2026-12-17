@@ -1,0 +1,130 @@
+:root {
+  --phc-teal: #0f766e;
+  --phc-teal-dark: #115e59;
+  --phc-teal-soft: #f0fdfa;
+  --phc-border: #e2e8f0;
+  --phc-surface: #ffffff;
+  --phc-bg: #f8fafc;
+}
+
+body {
+  font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--phc-bg);
+  color: #0f172a;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.font-mono-data {
+  font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-phc {
+  background-color: var(--phc-teal);
+  border-color: var(--phc-teal);
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.btn-phc:hover,
+.btn-phc:focus {
+  background-color: var(--phc-teal-dark);
+  border-color: var(--phc-teal-dark);
+  color: #ffffff;
+}
+
+.btn-phc-outline {
+  background-color: #f0fdfa;
+  border-color: #99f6e4;
+  color: var(--phc-teal);
+  font-weight: 600;
+}
+
+.btn-phc-outline:hover {
+  background-color: #ccfbf1;
+  border-color: #5eead4;
+  color: var(--phc-teal-dark);
+}
+
+.text-phc {
+  color: var(--phc-teal) !important;
+}
+
+.card-phc {
+  background-color: var(--phc-surface);
+  border: 1px solid var(--phc-border);
+  border-radius: 0.75rem;
+}
+
+.nav-phc-link {
+  color: #334155;
+  border-radius: 0.5rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  padding: 0.5rem 0.75rem;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  white-space: nowrap;
+}
+
+.nav-phc-link:hover {
+  background-color: #f1f5f9;
+  color: #0f172a;
+}
+
+.nav-phc-link.active {
+  background-color: var(--phc-teal);
+  color: #ffffff;
+}
+
+.phc-sidebar {
+  width: 240px;
+  min-width: 240px;
+  border-right: 1px solid var(--phc-border);
+  background-color: #ffffff;
+}
+
+.phc-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1050;
+  background-color: rgba(15, 23, 42, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+}
+
+.phc-modal-card {
+  background-color: #ffffff;
+  border: 1px solid var(--phc-border);
+  border-radius: 0.75rem;
+  width: 100%;
+  max-width: 28rem;
+  padding: 1.5rem;
+}
+
+@media (max-width: 991.98px) {
+  .phc-sidebar-mobile {
+    position: fixed;
+    top: 56px;
+    bottom: 0;
+    left: 0;
+    z-index: 1040;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Primary Healthcare Management and Patient Continuity System",
+  "description": "Organized patient records, vitals, consultations, follow-ups, and laboratory investigations for Primary Health Centres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
